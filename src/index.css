@@ -1,0 +1,8 @@
+:root {
+  --primary: #32A287;      /* Teal */
+  --secondary: #A30000;    /* Red */
+  --accent: #ECFEC2;       /* Light green */
+  --dark: #160C28;         /* Almost black */
+  --bg: #1E1E24;           /* Dark gray */
+  --font: sans-serif;
+}
